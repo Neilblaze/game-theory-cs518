@@ -30,4 +30,4 @@
 ---
 
 [Get Started](#game-theory-cs518)
-[GitHub](https://github.com/neilblaze/Game-Theory)
+[GitHub](https://github.com/neilblaze/game-theory-cs518)
