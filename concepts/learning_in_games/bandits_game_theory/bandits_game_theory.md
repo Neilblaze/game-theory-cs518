@@ -3,7 +3,7 @@
 - **Prerequisites**: **Probability**, **Expected Value**, **Exploration vs. Exploitation**
 - **Related Notes**: **UCB Algorithm** | **Thompson Sampling** | **Regret Minimization**
 - **Interview priority**: High (ML / Data Science / Product)
-- **Tagged Companies**: Google, Meta, Netflix, Spotify, Amazon.
+- **Tagged Companies**: Google, Meta, Netflix, Spotify, Amazon
 - **Last updated**: 24-12-2025
 
 ---

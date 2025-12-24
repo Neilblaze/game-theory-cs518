@@ -3,7 +3,7 @@
 - **Prerequisites**: **Repeated Games**, **Credible Threats**
 - **Related Notes**: **Grim Trigger** | **Tit-for-Tat** | **Punishment**
 - **Interview priority**: High
-- **Tagged Companies**: Companies with high-stakes trading or competitive strategy.
+- **Tagged Companies**: Jane Street
 - **Last updated**: 24-12-2025
 
 ---

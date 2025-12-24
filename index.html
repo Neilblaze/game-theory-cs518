@@ -1514,8 +1514,8 @@
     <script>
         window.$docsify = {
             name: '🎮 Game Theory',
-            nameLink: '/',
-            repo: 'https://github.com/neilblaze/Game-Theory',
+            nameLink: 'https://neilblaze.github.io/game-theory-cs518',
+            repo: 'https://github.com/neilblaze/game-theory-cs518',
             loadSidebar: true,
             subMaxLevel: 3,
             coverpage: true,
@@ -1583,9 +1583,6 @@
 
     <!-- Custom Scripts: Resizable Sidebar & Link Fixer -->
     <script>
-        // =============================================
-        // RESIZABLE SIDEBAR
-        // =============================================
         (function () {
             let isResizing = false;
             let resizer = null;
@@ -1733,56 +1730,54 @@
             }
         })();
 
-        // =============================================
-        // DOCSIFY PLUGINS: LINK FIXER & COMPANY BADGES
-        // =============================================
+
         window.$docsify = window.$docsify || {};
         window.$docsify.plugins = [].concat(window.$docsify.plugins || [], [
             function (hook, vm) {
                 // Company logo URLs using logo.clearbit.com for real logos
                 const companyLogos = {
-                    'google': 'https://logo.clearbit.com/google.com',
-                    'meta': 'https://logo.clearbit.com/meta.com',
-                    'facebook': 'https://logo.clearbit.com/facebook.com',
-                    'amazon': 'https://logo.clearbit.com/amazon.com',
-                    'aws': 'https://logo.clearbit.com/aws.amazon.com',
-                    'microsoft': 'https://logo.clearbit.com/microsoft.com',
-                    'apple': 'https://logo.clearbit.com/apple.com',
-                    'netflix': 'https://logo.clearbit.com/netflix.com',
-                    'goldman sachs': 'https://logo.clearbit.com/goldmansachs.com',
-                    'uber': 'https://logo.clearbit.com/uber.com',
-                    'stripe': 'https://logo.clearbit.com/stripe.com',
-                    'openai': 'https://logo.clearbit.com/openai.com',
-                    'deepmind': 'https://logo.clearbit.com/deepmind.com',
-                    'jane street': 'https://logo.clearbit.com/janestreet.com',
-                    'citadel': 'https://logo.clearbit.com/citadel.com',
-                    'two sigma': 'https://logo.clearbit.com/twosigma.com',
-                    'tesla': 'https://logo.clearbit.com/tesla.com',
-                    'linkedin': 'https://logo.clearbit.com/linkedin.com',
-                    'spotify': 'https://logo.clearbit.com/spotify.com',
-                    'airbnb': 'https://logo.clearbit.com/airbnb.com',
-                    'palantir': 'https://logo.clearbit.com/palantir.com',
-                    'nvidia': 'https://logo.clearbit.com/nvidia.com',
-                    'intel': 'https://logo.clearbit.com/intel.com',
-                    'ibm': 'https://logo.clearbit.com/ibm.com',
-                    'oracle': 'https://logo.clearbit.com/oracle.com',
-                    'salesforce': 'https://logo.clearbit.com/salesforce.com',
-                    'adobe': 'https://logo.clearbit.com/adobe.com',
+                    'google': 'https://img.icons8.com/?size=512&id=17949&format=png',
+                    'meta': 'https://img.icons8.com/?size=512&id=wA5rN96FVDtq&format=png',
+                    'facebook': 'https://img.icons8.com/?size=512&id=118497&format=png',
+                    'amazon': 'https://img.icons8.com/?size=512&id=21295&format=png',
+                    'aws': 'https://img.icons8.com/?size=512&id=33039&format=png',
+                    'microsoft': 'https://img.icons8.com/?size=512&id=22989&format=png',
+                    'apple': 'https://img.icons8.com/?size=512&id=30840&format=png',
+                    'netflix': '	https://img.icons8.com/?size=512&id=ortlsYTZxMvT&format=png',
+                    // 'goldman sachs': 'https://logo.clearbit.com/goldmansachs.com',
+                    'uber': '	https://img.icons8.com/?size=512&id=54113&format=png',
+                    // 'stripe': 'https://logo.clearbit.com/stripe.com',
+                    'openai': 'https://img.icons8.com/?size=512&id=Nts60kQIvGqe&format=png',
+                    'deepmind': 'https://registry.npmmirror.com/@lobehub/icons-static-png/1.75.0/files/dark/deepmind-color.png',
+                    // 'jane street': 'https://logo.clearbit.com/janestreet.com',
+                    // 'citadel': 'https://logo.clearbit.com/citadel.com',
+                    // 'two sigma': 'https://logo.clearbit.com/twosigma.com',
+                    'tesla': '	https://img.icons8.com/?size=512&id=34784&format=png',
+                    'linkedin': 'https://img.icons8.com/?size=512&id=13930&format=png',
+                    'spotify': 'https://img.icons8.com/?size=512&id=11116&format=png',
+                    // 'airbnb': 'https://logo.clearbit.com/airbnb.com',
+                    // 'palantir': 'https://logo.clearbit.com/palantir.com',
+                    'nvidia': 'https://img.icons8.com/?size=512&id=yqf95864UzeQ&format=png',
+                    // 'intel': 'https://logo.clearbit.com/intel.com',
+                    'ibm': 'https://img.icons8.com/?size=512&id=31754&format=png',
+                    'oracle': 'https://img.icons8.com/?size=512&id=39913&format=png',
+                    'salesforce': 'https://img.icons8.com/?size=512&id=38804&format=png',
+                    'adobe': 'https://img.icons8.com/?size=512&id=118571&format=png',
                     'twitter': 'https://logo.clearbit.com/twitter.com',
-                    'x': 'https://logo.clearbit.com/x.com',
-                    'snap': 'https://logo.clearbit.com/snap.com',
-                    'snapchat': 'https://logo.clearbit.com/snapchat.com',
-                    'tiktok': 'https://logo.clearbit.com/tiktok.com',
-                    'bytedance': 'https://logo.clearbit.com/bytedance.com',
-                    'paypal': 'https://logo.clearbit.com/paypal.com',
-                    'square': 'https://logo.clearbit.com/squareup.com',
+                    'x': '	https://img.icons8.com/?size=512&id=phOKFKYpe00C&format=png',
+                    // 'snap': 'https://logo.clearbit.com/snap.com',
+                    // 'snapchat': 'https://logo.clearbit.com/snapchat.com',
+                    // 'tiktok': 'https://logo.clearbit.com/tiktok.com',
+                    // 'bytedance': 'https://logo.clearbit.com/bytedance.com',
+                    // 'paypal': 'https://logo.clearbit.com/paypal.com',
+                    // 'square': 'https://logo.clearbit.com/squareup.com',
                     'block': 'https://logo.clearbit.com/block.xyz',
-                    'coinbase': 'https://logo.clearbit.com/coinbase.com',
+                    'coinbase': 'https://img.icons8.com/?size=512&id=5qUJBPRD9xiI&format=png',
                     'robinhood': 'https://logo.clearbit.com/robinhood.com',
                     'bloomberg': 'https://logo.clearbit.com/bloomberg.com',
-                    'morgan stanley': 'https://logo.clearbit.com/morganstanley.com',
-                    'jp morgan': 'https://logo.clearbit.com/jpmorgan.com',
-                    'jpmorgan': 'https://logo.clearbit.com/jpmorgan.com'
+                    'morgan stanley': 'https://logo.clearbit.com/morganstanley.com'
+                    // 'jp morgan': 'https://logo.clearbit.com/jpmorgan.com',
+                    // 'jpmorgan': 'https://logo.clearbit.com/jpmorgan.com'
                 };
 
                 // Company name to CSS class mapping
@@ -1809,8 +1804,6 @@
                     'airbnb': 'default'
                 };
 
-                // Fix ONLY ./something.md style relative links
-                // This does NOT affect sidebar links which use /concepts/... format
                 hook.beforeEach(function (content) {
                     const currentFile = vm.route.file;
                     if (!currentFile) return content;
@@ -1822,8 +1815,6 @@
 
                     if (!currentDir) return content;
 
-                    // ONLY transform ./something.md links (with explicit ./ prefix)
-                    // Convert to absolute path format that Docsify understands
                     content = content.replace(
                         /\[([^\]]+)\]\(\.\/([^)]+)\)/g,
                         function (match, text, path) {
@@ -1836,9 +1827,7 @@
                     return content;
                 });
 
-                // Transform company badges after HTML rendering
                 hook.afterEach(function (html, next) {
-                    // Transform company names into badges
                     // Match lines like "- **Tagged Companies**: Google, Meta, Amazon"
                     html = html.replace(
                         /<li><strong>Tagged Companies<\/strong>:\s*([^<]+)<\/li>/gi,

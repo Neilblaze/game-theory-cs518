@@ -3,7 +3,7 @@
 - **Prerequisites**: **Mechanism Design**, **Computational Complexity**, **VCG Mechanism**
 - **Related Notes**: **Incentive Compatibility** | **Computational Efficiency** | **Approximation Algorithms**
 - **Interview priority**: High (Systems Design / Distributed Systems)
-- **Tagged Companies**: Google, Amazon, Microsoft, Blockchain platforms.
+- **Tagged Companies**: Google, Amazon, Microsoft, Binance, Coinbase
 - **Last updated**: 24-12-2025
 
 ---

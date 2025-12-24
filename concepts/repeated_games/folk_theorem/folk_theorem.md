@@ -3,7 +3,7 @@
 - **Prerequisites**: **Infinitely Repeated Games**, **Nash Equilibrium**
 - **Related Notes**: **Cooperaton** | **Trigger Strategies** | **Sustainability**
 - **Interview priority**: Medium (Theory)
-- **Tagged Companies**: Research-heavy firms (Google DeepMind, Microsoft Research)
+- **Tagged Companies**: Google DeepMind, Microsoft Research
 - **Last updated**: 24-12-2025
 
 ---

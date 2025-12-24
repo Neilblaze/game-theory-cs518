@@ -3,7 +3,7 @@
 - **Prerequisites**: **Preference Ordering**, **Utility Theory**
 - **Related Notes**: **Arrow's Impossibility Theorem** | **Voting Games** | **Fair Allocation**
 - **Interview priority**: Medium
-- **Tagged Companies**: Google (Decision science), Meta (Governance)
+- **Tagged Companies**: Google, Meta
 - **Last updated**: 24-12-2025
 
 ---

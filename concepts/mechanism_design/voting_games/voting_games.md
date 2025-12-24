@@ -3,7 +3,7 @@
 - **Prerequisites**: **Social Choice Theory**, **Nash Equilibrium**
 - **Related Notes**: **Strategic Voting** | **Arrow's Impossibility Theorem** | **Borda Count**
 - **Interview priority**: Medium
-- **Tagged Companies**: Companies with DAOs or Board Governance
+- **Tagged Companies**: Coinbase, Binance
 - **Last updated**: 24-12-2025
 
 ---

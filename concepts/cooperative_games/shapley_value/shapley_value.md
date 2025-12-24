@@ -3,7 +3,7 @@
 - **Prerequisites**: **Cooperative Games**, **Combinatorics**
 - **Related Notes**: **SHAP (Machine Learning)** | **Fair Allocation** | **Marginal Contribution**
 - **Interview priority**: High
-- **Tagged Companies**: Google, Meta, Jane Street (Explainability context)
+- **Tagged Companies**: Google, Meta, Jane Street
 - **Last updated**: 24-12-2025
 
 ---

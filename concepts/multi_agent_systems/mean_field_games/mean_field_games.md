@@ -3,7 +3,7 @@
 - **Prerequisites**: **Stochastic Games**, **Partial Differential Equations (PDEs)**
 - **Related Notes**: **Population Games** | **Large Scale Systems** | **Social Dynamics**
 - **Interview priority**: Low (Except for Quantitative Finance or Advanced Research)
-- **Tagged Companies**: Hedge Funds, Central Banks, Google Research.
+- **Tagged Companies**: Hedge Funds, Central Banks, Google Research
 - **Last updated**: 24-12-2025
 
 ---

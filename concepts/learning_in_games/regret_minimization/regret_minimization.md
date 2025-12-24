@@ -3,7 +3,7 @@
 - **Prerequisites**: **Probability**, **Expected Utility**, **Nash Equilibrium**
 - **Related Notes**: **No-Regret Learning** | **Multi-Armed Bandits** | **Expert Advice**
 - **Interview priority**: High (ML / AI / Quant Trading)
-- **Tagged Companies**: Google (Ads), Meta (Feed ranking), DeepMind, Citadel.
+- **Tagged Companies**: Google (Ads), Meta, DeepMind, Citadel
 - **Last updated**: 24-12-2025
 
 ---

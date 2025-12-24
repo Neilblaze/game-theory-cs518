@@ -3,7 +3,7 @@
 - **Prerequisites**: **Multi-Armed Bandits**, **Regret Minimization**
 - **Related Notes**: **Exp3 Algorithm** | **No-Regret Learning** | **Minimax**
 - **Interview priority**: High (ML / Online Learning / Ad Tech)
-- **Tagged Companies**: Google (Ads), Meta, Amazon (Recommendations), DeepMind.
+- **Tagged Companies**: Google (Ads), Meta, Amazon (Recommendations), DeepMind
 - **Last updated**: 24-12-2025
 
 ---

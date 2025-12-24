@@ -3,7 +3,7 @@
 - **Prerequisites**: **Asymmetric Information**, **Moral Hazard**, **Adverse Selection**
 - **Related Notes**: **Incentive Alignment** | **Executive Compensation**
 - **Interview priority**: High
-- **Tagged Companies**: All (Corporate Governance context)
+- **Tagged Companies**: Government
 - **Last updated**: 24-12-2025
 
 ---

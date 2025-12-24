@@ -3,7 +3,7 @@
 - **Prerequisites**: **Repeated Games**, **Discounting**
 - **Related Notes**: **Subgame Perfect Equilibrium** | **Trigger Strategies** | **Sustainability**
 - **Interview priority**: High
-- **Tagged Companies**: Companies with long-term partnerships (Apple/Intel, etc.)
+- **Tagged Companies**: Apple, Intel
 - **Last updated**: 24-12-2025
 
 ---

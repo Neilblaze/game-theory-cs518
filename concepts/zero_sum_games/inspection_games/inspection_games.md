@@ -3,7 +3,7 @@
 - **Prerequisites**: `Zero-Sum Games`, `Mixed Strategy Equilibrium`
 - **Related Notes**: `Moral Hazard` | `Auditing` | `Deterrence`
 - **Interview priority**: High (Compliance/Audit/Security roles)
-- **Tagged Companies**: Big Four (Deloitte, PwC), Banks, IAEA
+- **Tagged Companies**: Deloitte, PwC, Banks, IAEA
 - **Last updated**: 24-12-2025
 
 ---

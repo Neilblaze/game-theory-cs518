@@ -3,7 +3,7 @@
 - **Prerequisites**: `Zero-Sum Games`, `Mixed Strategy Equilibrium`
 - **Related Notes**: `Matching Pennies` | `Cycle Logic`
 - **Interview priority**: High (Conceptual)
-- **Tagged Companies**: Meta, Google (as a test for simple AI)
+- **Tagged Companies**: Meta, Google
 - **Last updated**: 24-12-2025
 
 ---

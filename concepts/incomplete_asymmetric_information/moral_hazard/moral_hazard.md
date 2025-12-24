@@ -3,7 +3,7 @@
 - **Prerequisites**: **Asymmetric Information**, **Principal-Agent Problem**
 - **Related Notes**: **Adverse Selection** | **Deductibles** | **Incentives**
 - **Interview priority**: High
-- **Tagged Companies**: All Insurance, Banks, Uber, DoorDash
+- **Tagged Companies**: Goldman Sachs, Uber, DoorDash, JP Morgan
 - **Last updated**: 24-12-2025
 
 ---

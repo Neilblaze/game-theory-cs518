@@ -3,7 +3,7 @@
 - **Prerequisites**: **Nash Equilibrium**, **Graph Theory**
 - **Related Notes**: **Price of Anarchy** | **Small World Networks** | **Centrality**
 - **Interview priority**: High (Social Networks / Infra / Crypto)
-- **Tagged Companies**: Meta (Facebook), LinkedIn, Akamai, Ethereum (P2P layer)
+- **Tagged Companies**: Meta (Facebook), LinkedIn, Akamai, Ethereum
 - **Last updated**: 24-12-2025
 
 ---

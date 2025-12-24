@@ -3,7 +3,7 @@
 - **Prerequisites**: **Nash Equilibrium**, **Utility Theory**
 - **Related Notes**: **Nash Bargaining Solution** | **Ultimatum Game** | **Rubinstein Bargaining**
 - **Interview priority**: High (Negotiation / Economics / Market Design)
-- **Tagged Companies**: eBay, Amazon (Marketplace), Law Firms, Consulting.
+- **Tagged Companies**: eBay, Amazon (Marketplace), Palantir
 - **Last updated**: 24-12-2025
 
 ---

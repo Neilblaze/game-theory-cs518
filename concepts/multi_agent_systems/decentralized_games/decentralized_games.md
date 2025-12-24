@@ -3,7 +3,7 @@
 - **Prerequisites**: **Nash Equilibrium**, **Information Theory**
 - **Related Notes**: **Multi-Agent Systems** | **DecPOMDPs** | **Distributed Algorithms**
 - **Interview priority**: High (Distributed Systems / Crypto / Robotics)
-- **Tagged Companies**: Amazon (AWS), Google (Infra), Ethereum, Solana.
+- **Tagged Companies**: AWS, Google, Ethereum, Solana
 - **Last updated**: 24-12-2025
 
 ---

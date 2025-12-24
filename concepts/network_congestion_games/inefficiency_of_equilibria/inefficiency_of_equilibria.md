@@ -3,7 +3,7 @@
 - **Prerequisites**: **Nash Equilibrium**, **Pareto Optimality**, **Price of Anarchy**
 - **Related Notes**: **Social Welfare** | **Congestion Games** | **Tragedy of the Commons**
 - **Interview priority**: High (Systems Design / Economics)
-- **Tagged Companies**: Google, Amazon, Urban Planning, Policy Research.
+- **Tagged Companies**: Google, Amazon, Urban Planning, Policy Research
 - **Last updated**: 24-12-2025
 
 ---

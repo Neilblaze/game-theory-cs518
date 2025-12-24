@@ -3,7 +3,7 @@
 - **Prerequisites**: **Nash Equilibrium**, **Dominant Strategy**
 - **Related Notes**: **Public Goods** | **Prisoner's Dilemma** | **Sustainability**
 - **Interview priority**: High (Strategic thinking / Policy)
-- **Tagged Companies**: Companies with shared infrastructure (AWS, Google), ESG-focused firms.
+- **Tagged Companies**: AWS, Google
 - **Last updated**: 24-12-2025
 
 ---

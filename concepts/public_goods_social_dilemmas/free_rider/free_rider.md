@@ -3,7 +3,7 @@
 - **Prerequisites**: **Public Goods**, **Nash Equilibrium**
 - **Related Notes**: **Tragedy of the Commons** | **Collective Action** | **Social Dilemmas**
 - **Interview priority**: High (Ops / Community Management)
-- **Tagged Companies**: Wikipedia, NPR, Open Source Foundations (Linux/Apache).
+- **Tagged Companies**: Wikipedia, NPR, Apache, Canonical
 - **Last updated**: 24-12-2025
 
 ---

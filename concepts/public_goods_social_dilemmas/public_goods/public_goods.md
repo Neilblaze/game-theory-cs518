@@ -3,7 +3,7 @@
 - **Prerequisites**: **Nash Equilibrium**, **Mechanism Design**
 - **Related Notes**: **Free Rider Problem** | **Tragedy of the Commons** | **Lindahl Equilibrium**
 - **Interview priority**: High (Policy/Social roles)
-- **Tagged Companies**: Wikipedia, Google (Search as a public good), Governments
+- **Tagged Companies**: Wikipedia, Google
 - **Last updated**: 24-12-2025
 
 ---

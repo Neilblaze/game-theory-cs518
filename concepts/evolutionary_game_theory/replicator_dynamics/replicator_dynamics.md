@@ -3,7 +3,7 @@
 - **Prerequisites**: **Evolutionary Game Theory**, **Differential Equations**
 - **Related Notes**: **ESS** | **Population Games** | **Stability**
 - **Interview priority**: Low (unless specializing in Dynamics or Bio-computing)
-- **Tagged Companies**: Research labs, HFT firms (modeling strategy decay).
+- **Tagged Companies**: Research labs, HFT
 - **Last updated**: 24-12-2025
 
 ---

@@ -3,7 +3,7 @@
 - **Prerequisites**: **Markov Decision Processes (MDPs)**, **Stochastic Games**
 - **Related Notes**: **MARL** | **Bellman Equation** | **Q-Learning**
 - **Interview priority**: High (ML Engineering / Data Science)
-- **Tagged Companies**: Google (Brain/DeepMind), Microsoft (Research), NVIDIA.
+- **Tagged Companies**: Google (Brain/DeepMind), Microsoft (Research), NVIDIA
 - **Last updated**: 24-12-2025
 
 ---

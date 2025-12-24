@@ -3,7 +3,7 @@
 - **Prerequisites**: **Supply and Demand**, **Nash Equilibrium**, **Walrasian Equilibrium**
 - **Related Notes**: **Price Discovery** | **General Equilibrium Theory** | **Market Clearing**
 - **Interview priority**: High (Economics / Trading / Market Design)
-- **Tagged Companies**: Trading firms, Central Banks, Amazon (Marketplace), Uber.
+- **Tagged Companies**: Trading firms, Central Banks, Amazon (Marketplace), Uber
 - **Last updated**: 24-12-2025
 
 ---

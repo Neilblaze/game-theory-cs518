@@ -3,7 +3,7 @@
 - **Prerequisites**: **Nash Equilibrium**, **Discounting / Time Value of Money**
 - **Related Notes**: **Folk Theorem** | **Trigger Strategies** | **Cooperaton**
 - **Interview priority**: High
-- **Tagged Companies**: Google, Meta, Jane Street (Market making context)
+- **Tagged Companies**: Google, Meta, Jane Street
 - **Last updated**: 24-12-2025
 
 ---

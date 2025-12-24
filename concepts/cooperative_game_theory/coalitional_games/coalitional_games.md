@@ -3,7 +3,7 @@
 - **Prerequisites**: `Cooperative Games`, `Utility Theory`
 - **Related Notes**: `The Core` | `Shapley Value` | `Fair Division`
 - **Interview priority**: Medium
-- **Tagged Companies**: Companies with supply chain or M&A focus.
+- **Tagged Companies**: Uber, ebay
 - **Last updated**: 24-12-2025
 
 ---

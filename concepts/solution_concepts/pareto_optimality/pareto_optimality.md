@@ -3,7 +3,7 @@
 - **Prerequisites**: `Utility Theory`, `Nash Equilibrium`
 - **Related Notes**: `Efficiency` | `Kaldor-Hicks Efficiency` | `Social Choice`
 - **Interview priority**: High (Core Concept)
-- **Tagged Companies**: All (Economics/Product context)
+- **Tagged Companies**: Amazon, Ebay
 - **Last updated**: 24-12-2025
 
 ---

@@ -3,7 +3,7 @@
 - **Prerequisites**: **Sequential Games**, **Backward Induction**
 - **Related Notes**: **Credible Threats** | **Strategic Move** | **Signaling**
 - **Interview priority**: High
-- **Tagged Companies**: Companies in high-stakes negotiation or hardware manufacturing.
+- **Tagged Companies**: Tesla, Goldman Sachs
 - **Last updated**: 24-12-2025
 
 ---

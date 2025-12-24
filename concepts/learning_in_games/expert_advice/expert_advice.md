@@ -3,7 +3,7 @@
 - **Prerequisites**: **Regret Minimization**, **Weighted Majority**
 - **Related Notes**: **Multiplicative Weights** | **Hedge Algorithm** | **Online Learning**
 - **Interview priority**: Medium (ML Research / Quant)
-- **Tagged Companies**: Google (Research), Hedge Funds, Trading Firms.
+- **Tagged Companies**: Google Research, HFT
 - **Last updated**: 24-12-2025
 
 ---

@@ -3,7 +3,7 @@
 - **Prerequisites**: **Asymmetric Information**, **Bayesian Games**
 - **Related Notes**: **Moral Hazard** | **The Market for Lemons** | **Condition Screening**
 - **Interview priority**: High
-- **Tagged Companies**: All Insurance, Fintech, Used Marketplaces (eBay, Airbnb)
+- **Tagged Companies**: eBay, Airbnb
 - **Last updated**: 24-12-2025
 
 ---

@@ -3,7 +3,7 @@
 - **Prerequisites**: **Regret Minimization**, **Mixed Strategies**
 - **Related Notes**: **Correlated Equilibrium** | **Coarse Correlated Equilibrium** | **Multiplicative Weights**
 - **Interview priority**: High (AI / ML infrastructure)
-- **Tagged Companies**: Google (Research), DeepMind, OpenAI, Microsoft.
+- **Tagged Companies**: Google Research, DeepMind, OpenAI, Microsoft
 - **Last updated**: 24-12-2025
 
 ---

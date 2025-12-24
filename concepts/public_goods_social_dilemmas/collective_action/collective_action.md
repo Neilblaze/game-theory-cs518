@@ -3,7 +3,7 @@
 - **Prerequisites**: **Nash Equilibrium**, **Coordination Games**
 - **Related Notes**: **Free-Rider Problem** | **Threshold Games** | **Social Dilemmas**
 - **Interview priority**: Medium (Sociology / Management / Decentralized systems)
-- **Tagged Companies**: DAO structures (MakerDAO, Uniswap), Union organizers, Charity platforms.
+- **Tagged Companies**: MakerDAO, Uniswap
 - **Last updated**: 24-12-2025
 
 ---

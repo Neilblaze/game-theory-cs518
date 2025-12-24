@@ -3,7 +3,7 @@
 - **Prerequisites**: `Nash Equilibrium`, `Probability Theory`
 - **Related Notes**: `Evolutionarily Stable Strategies` | `Replicator Dynamics` | `Hawk-Dove Game`
 - **Interview priority**: Medium (Biology/Simulation context)
-- **Tagged Companies**: DeepMind, OpenAI (Multi-agent training)
+- **Tagged Companies**: DeepMind, OpenAI
 - **Last updated**: 24-12-2025
 
 ---

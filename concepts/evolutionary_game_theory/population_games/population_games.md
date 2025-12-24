@@ -3,7 +3,7 @@
 - **Prerequisites**: **Evolutionary Game Theory**, **Nash Equilibrium**
 - **Related Notes**: **Congestion Games** | **Replicator Dynamics** | **Social Norms**
 - **Interview priority**: Medium (Behavioral Economics / Sociology)
-- **Tagged Companies**: Companies modeling large-scale user behavior (Meta, Uber, Netflix).
+- **Tagged Companies**: Meta, Uber, Netflix
 - **Last updated**: 24-12-2025
 
 ---

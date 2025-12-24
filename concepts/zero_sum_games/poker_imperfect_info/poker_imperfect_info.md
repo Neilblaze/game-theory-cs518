@@ -3,7 +3,7 @@
 - **Prerequisites**: `Zero-Sum Games`, `Bayesian Games`, `Mixed Strategy Equilibrium`
 - **Related Notes**: `CFR (CFR+) Algorithms` | `GTO (Game Theory Optimal)` | `Bluffing`
 - **Interview priority**: Very High (DeepMind/OpenAI context)
-- **Tagged Companies**: DeepMind, Meta (Libratus), Jane Street, Susquehanna
+- **Tagged Companies**: DeepMind, Meta, Jane Street, Susquehanna
 - **Last updated**: 24-12-2025
 
 ---

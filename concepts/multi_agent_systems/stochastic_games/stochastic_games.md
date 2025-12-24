@@ -3,7 +3,7 @@
 - **Prerequisites**: **Markov Decision Processes (MDPs)**, **Nash Equilibrium**
 - **Related Notes**: **MARL** | **Markov Games** | **Extensive Form Games**
 - **Interview priority**: High (AI / Robotics / Game Design)
-- **Tagged Companies**: OpenAI, DeepMind, Tesla (FSD), Sony (GT Sophy).
+- **Tagged Companies**: OpenAI, DeepMind, Tesla (FSD), Sony
 - **Last updated**: 24-12-2025
 
 ---

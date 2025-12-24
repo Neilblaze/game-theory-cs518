@@ -3,7 +3,7 @@
 - **Prerequisites**: **Cooperative Games**, **Nash Equilibrium**
 - **Related Notes**: **Grand Coalition** | **Shapley Value** | **Stability**
 - **Interview priority**: High (Strategic roles)
-- **Tagged Companies**: Companies involved in M&A, Syndication, or Partner ecosystems.
+- **Tagged Companies**: Palantir
 - **Last updated**: 24-12-2025
 
 ---

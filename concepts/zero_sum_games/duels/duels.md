@@ -3,7 +3,7 @@
 - **Prerequisites**: `Zero-Sum Games`, `Mixed Strategy Equilibrium`
 - **Related Notes**: `Preemption Games` | `War of Attrition`
 - **Interview priority**: Medium (Unless in specialized Finance)
-- **Tagged Companies**: Hedge Funds, High-Frequency Trading
+- **Tagged Companies**: Hedge Funds, HFT
 - **Last updated**: 24-12-2025
 
 ---

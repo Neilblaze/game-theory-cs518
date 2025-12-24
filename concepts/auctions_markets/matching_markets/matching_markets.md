@@ -3,7 +3,7 @@
 - **Prerequisites**: **Preference Ordering**, **Stability**
 - **Related Notes**: **Gale-Shapley Algorithm** | **Two-Sided Markets** | **Deferred Acceptance**
 - **Interview priority**: High
-- **Tagged Companies**: Google, Uber, Tinder, AirBnB, Residency Match (NRMP)
+- **Tagged Companies**: Google, Uber, Tinder, AirBnB
 - **Last updated**: 24-12-2025
 
 ---

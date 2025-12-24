@@ -3,7 +3,7 @@
 - **Prerequisites**: `Nash Equilibrium`, `Congestion Games`
 - **Related Notes**: `Price of Stability` | `Braess Paradox` | `Efficiency`
 - **Interview priority**: High (Distributed Systems/Infra)
-- **Tagged Companies**: Google (Network infra), Uber (Dispatch), Cloudflare
+- **Tagged Companies**: Google, Uber, Cloudflare
 - **Last updated**: 24-12-2025
 
 ---
