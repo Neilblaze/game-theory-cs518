@@ -250,3 +250,4 @@ Game-theoretic analysis of systems with multiple strategic agents.
 4. V. Krishna, Auction theory, Elsevier, 2002.
 5. K. R. Apt and E. Graedel, Lectures in Game Theory for Computer Scientists, Cambridge University Press, 2011.
 6. J. von Neumann and O. Morgenstern, Theory of Games and Economic Behavior, Princeton Univ. Press, 1944.
+7. Game Theory, Giacomo et. al (https://arxiv.org/abs/1512.06808)
